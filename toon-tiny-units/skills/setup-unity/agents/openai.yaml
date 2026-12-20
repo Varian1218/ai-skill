@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Unity"
+  short_description: "Tạo scene Unity, đặt model và thêm Animator"
+  default_prompt: "Dùng $setup-unity để tạo scene cho model được chọn và thêm Animator."

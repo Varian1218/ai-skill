@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unit Pipeline"
+  short_description: "Tạo nhân vật Unit từ URL hoặc tiếp tục từ bước bất kỳ"
+  default_prompt: "Dùng $unit-pipeline để chạy từ URL hoặc từ bước tôi chỉ định đến scene Unity có Animator. Ví dụ $unit-pipeline $unit3d DiaoChan."

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "toon-tiny-units",
+  "version": "1.0.0",
+  "description": "Tạo nhân vật chibi cho Unity từ ảnh hoặc URL, qua A-pose, dựng hình Blender, rig và thiết lập Animator."
+}

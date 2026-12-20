@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gen 4 ảnh đa góc A-Pose"
+  short_description: "Tạo bốn góc từ ảnh nhân vật 2D để dựng model 3D"
+  default_prompt: "Dùng $gen-a-pose tạo 4 ảnh A-pose từ CaiYan/CaiYan.png để dựng model 3D."

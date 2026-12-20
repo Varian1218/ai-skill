@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gen PNG · Unit"
+  short_description: "Vẽ nhân vật chibi nền trong suốt từ URL tham khảo"
+  default_prompt: "Dùng $gen-png để tạo ảnh chibi Unit từ URL nhân vật tôi cung cấp."
