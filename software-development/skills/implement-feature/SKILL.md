@@ -1,9 +1,22 @@
 ---
-name: unity-multi-agent
-description: Coordinate multiple Codex agents for Unity C# features, bug fixes and audits. Use when the user requests parallel Unity work, independent QA and review, or explicitly invokes this workflow.
+name: implement-feature
+description: Implement a Unity C# feature with parallel development, independent QA and review. Use when asked to implement a Unity feature, coordinate Unity fixes or audits, or explicitly invoke this workflow.
 ---
 
 Act as coordinator. Read project instructions and inspect existing changes, test commands and relevant code. Preserve user work. Define observable acceptance criteria, scope, dependencies and data risks. Prefer existing utilities and minimal changes.
+
+## Agent defaults
+
+| Role | Model | Reasoning effort |
+| --- | --- | --- |
+| Main coordinator | gpt-6.3-astra | medium |
+| Developer | gpt-6.2-sol | medium |
+| QA | gpt-6.2-sol | high |
+| Reviewer | gpt-6.3-astra | high |
+
+The Main row recommends session settings. Keep the active session and its settings. For each delegated role, explicitly request the listed model and reasoning_effort at spawn when permitted. Honor user overrides and runtime restrictions. Use fresh contexts (fork_turns="none" where available) and supply self-contained task briefs. If model selection is unavailable or disallowed, inherit the session settings and disclose the fallback. Distinguish requested settings from confirmed ones. Never claim an unverified model or effort ran.
+
+## Workflow
 
 For implementation, agree on public contracts first. Spawn separate Developer and QA subagents concurrently. Give each the original requirements, constraints, exclusive writable paths and requested evidence. Keep shared files under coordinator ownership. For a trivial change keep implementation local and delegate only an independent check unless the user specifies roles. If delegation is unavailable, disclose this and perform sequential checks without claiming independent review.
 
