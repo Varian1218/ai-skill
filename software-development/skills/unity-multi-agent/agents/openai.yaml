@@ -1,0 +1,14 @@
+interface:
+  display_name: Unity Multi-Agent
+  short_description: Coordinate Unity implementation, testing, and review
+  default_prompt: Use $unity-multi-agent to implement and verify this Unity task with
+    independent QA and review.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
