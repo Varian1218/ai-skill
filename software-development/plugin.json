@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "software-development",
-  "version": "1.0.0",
-  "description": "Chẩn đoán lỗi, kiểm tra thay đổi mã nguồn và cập nhật AGENTS.md."
+  "version": "1.1.0",
+  "description": "Chẩn đoán lỗi, kiểm tra thay đổi mã nguồn, cập nhật AGENTS.md và điều phối nhiều agent trong Unity."
 }
