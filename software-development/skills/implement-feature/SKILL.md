@@ -1,20 +1,23 @@
 ---
 name: implement-feature
-description: Implement a Unity C# feature with parallel development, independent QA and review. Use when asked to implement a Unity feature, coordinate Unity fixes or audits, or explicitly invoke this workflow.
+description: Implement a Unity C# feature with parallel development, independent QA and review. Use when asked to implement a Unity feature, coordinate Unity fixes or audits, set up the bundled agents using setup-agents, or explicitly invoke this workflow.
 ---
+
+## One-time setup
+
+Only when explicitly asked to install or configure the bundled agents (including "setup-agents"), run this setup instead of the feature workflow. Resolve the target project root from the user's workspace, never from the plugin cache. If ambiguous, ask. Copy only the three TOML files listed below from this skill's agents/ directory to the project's .codex/agents/. Create missing directories, skip identical files, and report conflicting names or symlinks without overwriting them. Verify copied bytes and report each status. If resources are missing, report that and stop. Open a new Codex session in the trusted project to discover the roles. Do not change global settings.
+
+## Coordination
 
 Act as coordinator. Read project instructions and inspect existing changes, test commands and relevant code. Preserve user work. Define observable acceptance criteria, scope, dependencies and data risks. Prefer existing utilities and minimal changes.
 
-## Agent defaults
+## Custom agents
 
-| Role | Model | Reasoning effort |
-| --- | --- | --- |
-| Main coordinator | gpt-6.3-astra | medium |
-| Developer | gpt-6.2-sol | medium |
-| QA | gpt-6.2-sol | high |
-| Reviewer | gpt-6.3-astra | high |
+- Developer uses `developer` from [developer.toml](agents/developer.toml).
+- QA uses `qa` from [qa.toml](agents/qa.toml).
+- Reviewer uses `reviewer` from [reviewer.toml](agents/reviewer.toml).
 
-The Main row recommends session settings. Keep the active session and its settings. For each delegated role, explicitly request the listed model and reasoning_effort at spawn when permitted. Honor user overrides and runtime restrictions. Use fresh contexts (fork_turns="none" where available) and supply self-contained task briefs. If model selection is unavailable or disallowed, inherit the session settings and disclose the fallback. Distinguish requested settings from confirmed ones. Never claim an unverified model or effort ran.
+Keep the current coordinator settings (recommended gpt-6.3-astra, medium). Request each installed matching role by name. Use the TOML files as the source of model, model_reasoning_effort and role instructions. Avoid conflicting local definitions. If a role is missing, unsupported or conflicts with an explicit user override, delegate to a generic agent with the corresponding brief and allowed model and effort, honoring user choices. If overrides are unavailable, inherit session settings. Disclose fallbacks and distinguish requested settings from verified ones. Use fresh contexts and self-contained briefs.
 
 ## Workflow
 
