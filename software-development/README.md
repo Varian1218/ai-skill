@@ -7,6 +7,24 @@ codex plugin marketplace add Varian1218/ai-skill
 codex plugin add software-development@toon-tiny
 ```
 
+## Kích hoạt custom agents trong Codex local
+
+Sau khi cài plugin, mở dự án đích và gửi yêu cầu sau một lần.
+
+```text
+$implement-feature setup-agents
+```
+
+Skill sao chép ba file TOML vào `.codex/agents/` của dự án và giữ nguyên file trùng tên. Mở phiên Codex mới trong dự án tin cậy. Nếu cài thủ công, chỉ sao chép ba file bên dưới. Khi nâng cấp, so sánh bản cũ trước khi thay thế. Gỡ plugin vẫn giữ các bản sao trong dự án.
+
+| Agent | Model | Effort | Phạm vi |
+| --- | --- | --- | --- |
+| [developer](skills/implement-feature/agents/developer.toml) | gpt-6.2-sol | medium | Mã tính năng |
+| [qa](skills/implement-feature/agents/qa.toml) | gpt-6.2-sol | high | Viết test độc lập |
+| [reviewer](skills/implement-feature/agents/reviewer.toml) | gpt-6.3-astra | high | Chỉ đọc và báo lỗi |
+
+Agent chính giữ cấu hình của phiên và điều phối chạy Unity. Có thể gọi riêng bằng yêu cầu như “Dùng subagent reviewer để kiểm tra diff hiện tại”. Nếu thiếu agent hoặc model, skill sẽ báo cách xử lý thay thế.
+
 ## Cách dùng
 
 - [`$root-cause-first`](skills/root-cause-first/SKILL.md) tìm nguyên nhân và viết test tái hiện lỗi trước khi sửa.
