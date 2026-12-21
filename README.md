@@ -11,7 +11,7 @@ codex plugin add toon-tiny-units@toon-tiny
 
 ## [Phát triển phần mềm](./software-development/)
 
-Bộ 3 skill Codex giúp tìm nguyên nhân lỗi, review thay đổi và cập nhật AGENTS.md.
+Bộ 4 skill Codex giúp tìm nguyên nhân lỗi, review thay đổi, cập nhật AGENTS.md và điều phối nhiều agent trong Unity.
 
 ```sh
 codex plugin marketplace add Varian1218/ai-skill
