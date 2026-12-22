@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Use $test to verify the approved behavior
+  display_name: Test
+  short_description: Run independent tests through the Tester agent
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Use $implement for approved code changes
+  display_name: Implement
+  short_description: Delegate approved implementation to Implementer
+policy:
+  allow_implicit_invocation: false

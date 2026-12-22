@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan"
+  short_description: "Delegate a read-only implementation plan to Planner"
+  default_prompt: "Use $plan to prepare a step-by-step plan for my review."

@@ -11,7 +11,7 @@ codex plugin add toon-tiny-units@toon-tiny
 
 ## [Phát triển phần mềm](./software-development/)
 
-Các skill hỗ trợ debug, review, cập nhật AGENTS.md và triển khai tính năng Unity với hai cấu hình model.
+Các skill hỗ trợ debug, review, cập nhật AGENTS.md và triển khai tính năng Unity với hai cấu hình model. [Quy trình Advisor](software-development/README.md#advisor) hỗ trợ lập kế hoạch, triển khai và kiểm thử độc lập.
 
 ```sh
 codex plugin marketplace add Varian1218/ai-skill

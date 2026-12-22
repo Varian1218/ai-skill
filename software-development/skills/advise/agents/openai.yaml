@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Use $advise to assess a technical decision
+  display_name: Advise
+  short_description: Evaluate evidence and consult Advisor through Main
+policy:
+  allow_implicit_invocation: false

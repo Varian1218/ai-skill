@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Use $advisor-implement to deliver a feature
+  display_name: Advisor-Implement
+  short_description: Coordinate planning, implementation and independent testing
+policy:
+  allow_implicit_invocation: false
