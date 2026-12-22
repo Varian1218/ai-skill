@@ -27,17 +27,8 @@ codex plugin marketplace add Varian1218/ai-skill
 codex plugin add software-development@toon-tiny
 ```
 
-## Kích hoạt custom agents trong Codex local
-
-Sau khi cài plugin, mở dự án đích và dùng lệnh setup-agents của bản tiết kiệm bên dưới nếu cần.
-
-## Bản tiết kiệm
-
-Gọi `$multi-agent-implement-feature-lite setup-agents` để cài thêm lite_developer, lite_qa và lite_reviewer. Cả ba dùng gpt-6-luna với effort lần lượt medium, high và high. Agent chính giữ model hiện tại. Skill hỏi trước khi tiếp tục nếu đọc được quota còn dưới 10%.
-
 ## Cách dùng
 
-- `$multi-agent-implement-feature-lite` dành cho tính năng nhỏ và sửa lỗi đơn giản.
 
 - [`$root-cause-first`](skills/root-cause-first/SKILL.md) tìm nguyên nhân và viết test tái hiện lỗi trước khi sửa.
 - [`$review-last-diff`](skills/review-last-diff/SKILL.md) kiểm tra thay đổi vừa thực hiện và báo lỗi kèm bằng chứng.
