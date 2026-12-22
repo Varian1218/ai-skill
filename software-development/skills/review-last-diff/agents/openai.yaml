@@ -1,4 +1,0 @@
-interface:
-  display_name: "Review Last Diff"
-  short_description: "Find evidence-backed blockers in your latest patch"
-  default_prompt: "Use $review-last-diff to review your last diff like a senior engineer who wants to reject it."

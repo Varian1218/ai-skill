@@ -1,0 +1,4 @@
+interface:
+  display_name: Review
+  short_description: Review diffs and verify behavior independently
+  default_prompt: Use $review to challenge the latest diff and verify its behavior.
