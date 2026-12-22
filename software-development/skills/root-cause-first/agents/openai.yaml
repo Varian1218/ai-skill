@@ -1,4 +1,0 @@
-interface:
-  display_name: "Root Cause First"
-  short_description: "Diagnose bugs in three lines and test before fixing"
-  default_prompt: "Use $root-cause-first to diagnose this bug, explain the cause in three lines, write a failing regression test, then make it pass."

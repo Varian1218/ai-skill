@@ -9,9 +9,10 @@ Gọi [$advisor-implement](skills/advisor-implement/SKILL.md) để Main điều
 | [$plan](skills/plan/SKILL.md) | Planner | Astra 6.3 High |
 | [$implement](skills/implement/SKILL.md) | Implementer | Luna 6 Medium |
 | [$review](skills/review/SKILL.md) | Reviewer | Luna 6 Medium |
+| [$debug](skills/debug/SKILL.md) | Debugger | Luna 6 Medium |
 | [$advise](skills/advise/SKILL.md) | Advisor | Astra 6.3 High |
 
-Sau khi cài plugin, sao chép bốn file TOML từ [agents](skills/advisor-implement/agents/) vào `~/.codex/agents/`. So sánh trước khi thay thế file trùng tên rồi mở phiên mới. Lệnh setup-agents bên dưới dành riêng cho các nhóm Unity.
+Sau khi cài plugin, sao chép năm file TOML từ [agents](skills/advisor-implement/agents/) vào `~/.codex/agents/`. So sánh trước khi thay thế file trùng tên rồi mở phiên mới. Lệnh setup-agents bên dưới dành riêng cho các nhóm Unity.
 
 ### Cấu hình cá nhân
 
@@ -30,14 +31,14 @@ codex plugin add software-development@toon-tiny
 ## Cách dùng
 
 
-- [`$root-cause-first`](skills/root-cause-first/SKILL.md) tìm nguyên nhân và viết test tái hiện lỗi trước khi sửa.
+- [`$debug`](skills/debug/SKILL.md) tìm nguyên nhân và viết test tái hiện lỗi trước khi sửa.
 - [`$review`](skills/review/SKILL.md) kiểm tra thay đổi vừa thực hiện và báo lỗi kèm bằng chứng.
 - [`$update-agents`](skills/update-agents/SKILL.md) ghi lại quy ước đã xác minh vào AGENTS.md.
 
 Ví dụ yêu cầu trong Codex
 
 ```text
-$root-cause-first Sửa lỗi giỏ hàng mất sản phẩm khi tải lại trang.
+$debug Sửa lỗi giỏ hàng mất sản phẩm khi tải lại trang.
 $review Kiểm tra bản sửa vừa rồi, chú ý trường hợp mất kết nối.
 $update-agents Ghi lại cách chạy test của dự án.
 ```
