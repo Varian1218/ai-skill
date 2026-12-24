@@ -5,7 +5,7 @@ description: Tạo 4 ảnh PNG A-pose đa góc từ ảnh nhân vật 2D như Ca
 
 # Tạo bốn hình chiếu A-pose
 
-Dùng ảnh người dùng chỉ định. Khi gọi không kèm ảnh trong dự án Unit, dùng CaiYan/CaiYan.png nếu có, nếu thiếu thì hỏi ảnh nguồn. Xem ảnh gốc và đọc hướng dẫn mỹ thuật của dự án trước khi tạo. Lưu từng PNG riêng trong thư mục A-Pose cạnh ảnh gốc. Giữ nguyên ảnh nguồn.
+Dùng ảnh người dùng chỉ định. Khi gọi không kèm ảnh trong dự án Unit, dùng C:/Prjs/ToonTinyUnits/CaiYan/CaiYan.png. Xem ảnh gốc và đọc hướng dẫn mỹ thuật của dự án trước khi tạo. Lưu từng PNG riêng trong thư mục A-Pose cạnh ảnh gốc. Giữ nguyên ảnh nguồn.
 
 ## Dựng hình tham chiếu
 

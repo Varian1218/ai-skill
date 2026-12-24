@@ -3,7 +3,7 @@ name: unit3d
 description: Build a chibi character from four A-Pose images in the Unit project using Blender MCP. Use when asked to model a named Unit character and export separate Head and Body assets.
 ---
 
-Run `$unit3d LadyZhen` with the requested character name or A-Pose folder. Resolve the character directory in the current Unit project. If ambiguous, ask which character. Read applicable AGENTS.md.
+Run `$unit3d LadyZhen` with the requested character name or A-Pose folder. Resolve the character directory in the current Unit project or C:/Prjs/ToonTinyUnits. If ambiguous, ask which character. Read applicable AGENTS.md.
 
 Inspect Front.png, Left.png, Right.png and Back.png in the character's A-Pose directory before modeling. Report missing views. Match front proportions and colors, profile depth and rear construction. Preserve asymmetric details in consistent world positions. For LadyZhen retain the open loop of the high purple bun, gold phoenix pin with turquoise beads, half-open eyes, slight smile, long layered hair, pale blue flared dress, deep teal hanging sleeves, gold edging, navy sash and jade pendant with tassel.
 

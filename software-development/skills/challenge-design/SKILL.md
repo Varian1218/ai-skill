@@ -18,6 +18,7 @@ description: Independently reassess a challenged engineering decision, especiall
 2. Kiểm tra cả giả định của người dùng và của AI. Nêu lý do mạnh nhất để giữ cách hiện tại và lý do mạnh nhất để thay đổi. Tìm phản ví dụ có thể bác bỏ mỗi cách. Nếu bỏ phần đang tranh luận, hành vi cụ thể nào sẽ thay đổi?
 3. So sánh với phương án đơn giản nhất khả thi, kể cả API hoặc thư viện sẵn có. Dùng cùng tiêu chí về tính đúng, edge case, độ phức tạp, rủi ro, chi phí chuyển đổi, bảo trì và hiệu năng khi liên quan. Ưu tiên giữ giải pháp phù hợp nếu lợi ích thay đổi không tương xứng với chi phí. Tránh thêm phương án chỉ để đủ danh sách.
 4. Dẫn chứng từ code, test, log hoặc số đo có thật. Với Unity, phân biệt Editor và bản build trên thiết bị đích nếu điều đó ảnh hưởng kết luận. Không bịa lý do cho quyết định cũ, kết quả kiểm thử hoặc số đo; không khẳng định tốc độ thực tế chỉ dựa trên độ phức tạp thuật toán. Khi thiếu dữ liệu, nêu phép kiểm tra nhỏ nhất có thể phân định hai phương án.
+5. Khi cần đánh giá độc lập cho quyết định kiến trúc lớn, mâu thuẫn đáng kể hoặc có bằng chứng mới làm thay đổi kết luận trước đó, Main có thể gọi Advisor theo `advise/SKILL.md`. Chỉ Main gọi Advisor trực tiếp. Agent con chuyển bằng chứng cụ thể, phương án đã thử và kết quả cho Main để Main quyết định có cần gọi Advisor hay không. Main tổng hợp ý kiến và chịu trách nhiệm về kết luận cuối cùng.
 
 ## Kết luận
 

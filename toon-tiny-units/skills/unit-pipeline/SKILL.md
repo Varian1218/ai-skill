@@ -20,9 +20,9 @@ Chạy toàn bộ bằng `$unit-pipeline https://en.wikipedia.org/wiki/Cai_Yan` 
 | `$unit-pipeline $rig DiaoChan` | `DiaoChan/Model/DiaoChanBody.fbx`, Head, atlas và `Unity/Assets/Sample/Sample.prefab` | 4–5 |
 | `$unit-pipeline $setup-unity DiaoChan` | Prefab đúng phiên bản hoặc `DiaoChan/Model/DiaoChanBody_Rigged.fbx` | 5 |
 
-Ở bước 2–5, dùng tên thư mục nhân vật N tại gốc dự án hiện tại hoặc đường dẫn đầu vào cụ thể. Ưu tiên đường dẫn được chỉ định, giữ tên N khi dùng `N/Versions/v02/`. Kiểm tra sản phẩm có sẵn thay cho đầu ra của bước liền trước. Nếu thiếu hoặc sai đầu vào, báo tệp cần bổ sung và bước cần chạy để tạo lại. Nếu có nhiều phiên bản phù hợp mà chưa xác định được bản cần dùng, hỏi người dùng chọn. Chỉ yêu cầu URL khi bắt đầu ở bước 1.
+Ở bước 2–5, dùng tên thư mục nhân vật N trong `C:/Prjs/ToonTinyUnits` hoặc đường dẫn đầu vào cụ thể. Ưu tiên đường dẫn được chỉ định, giữ tên N khi dùng `N/Versions/v02/`. Kiểm tra sản phẩm có sẵn thay cho đầu ra của bước liền trước. Nếu thiếu hoặc sai đầu vào, báo tệp cần bổ sung và bước cần chạy để tạo lại. Nếu có nhiều phiên bản phù hợp mà chưa xác định được bản cần dùng, hỏi người dùng chọn. Chỉ yêu cầu URL khi bắt đầu ở bước 1.
 
-Đọc AGENTS.md ở gốc dự án nếu có. Tính đường dẫn tài sản từ gốc dự án, đường dẫn skill từ thư mục chứa SKILL.md này. Nếu thiếu URL và chưa có yêu cầu tiếp tục từ sản phẩm có sẵn, hỏi liên kết. Với nhiều URL, xử lý riêng từng nhân vật. Đọc SKILL.md tương ứng trước mỗi bước và thực hiện đầy đủ các kiểm tra của skill đó. Lệnh chạy toàn bộ bao gồm cả dựng hình, rig và thiết lập scene Unity. Tự chuyển bước khi đạt yêu cầu.
+Đọc C:/Prjs/ToonTinyUnits/AGENTS.md. Nếu thiếu URL và chưa có yêu cầu tiếp tục từ sản phẩm có sẵn, hỏi liên kết. Với nhiều URL, xử lý riêng từng nhân vật. Đọc SKILL.md tương ứng trước mỗi bước và thực hiện đầy đủ các kiểm tra của skill đó. Lệnh chạy toàn bộ bao gồm cả dựng hình, rig và thiết lập scene Unity. Tự chuyển bước khi đạt yêu cầu.
 
 ## Thứ tự thực hiện
 

@@ -5,11 +5,11 @@ description: Tạo hoặc cập nhật scene riêng cho nhân vật trong dự �
 
 # Setup Unity
 
-Đọc AGENTS.md và dùng Unity MCP để kiểm tra đúng project Unity/ trong dự án hiện tại ở Edit Mode. Lấy tên nhân vật N từ yêu cầu hoặc model đang được nhắc tới, bỏ hậu tố Body_Rigged và phần mở rộng. Nếu còn nhiều lựa chọn ngang nhau, hỏi tên model.
+Đọc AGENTS.md và dùng Unity MCP để kiểm tra đúng project C:/Prjs/ToonTinyUnits/Unity ở Edit Mode. Lấy tên nhân vật N từ yêu cầu hoặc model đang được nhắc tới, bỏ hậu tố Body_Rigged và phần mở rộng. Nếu còn nhiều lựa chọn ngang nhau, hỏi tên model.
 
 ## Chuẩn bị
 
-- Lưu scene ở Unity/Assets/{N}/{N}.unity, tương ứng Assets/{N}/{N}.unity trong Editor. Đây là đường dẫn Unity cho yêu cầu Unity/{N}/{N}.scene. Tham khảo Assets/BuLianshi/BuLianshi.unity nếu có.
+- Lưu scene ở Unity/Assets/{N}/{N}.unity, tương ứng Assets/{N}/{N}.unity trong Editor. Đây là đường dẫn Unity cho yêu cầu Unity/{N}/{N}.scene. Tham khảo Assets/BuLianshi/BuLianshi.unity.
 - Dùng model được chỉ định. Mặc định tìm Assets/{N}/{N}Body_Rigged.fbx hoặc prefab hoàn chỉnh tương ứng nếu có cả Head và Body. Nếu chỉ có nguồn ở {N}/Model, sao chép FBX cùng texture cần thiết vào Assets/{N}, giữ cấu trúc tương đối và import. Giữ nguyên nguồn, asset có sẵn và GUID. Báo rõ nếu chỉ có Body. Nếu thiếu model, dừng trước khi tạo scene.
 
 ## Tạo và lưu

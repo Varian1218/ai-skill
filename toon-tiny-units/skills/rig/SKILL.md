@@ -7,16 +7,15 @@ description: Rig và skin LadyZhenBody.fbx hoặc Body FBX trong dự án Unit t
 
 Dùng Blender MCP. Nếu mất kết nối, báo người dùng trước khi đổi cách làm. Đọc AGENTS.md và kiểm tra scene hiện tại, chỉ chạy ở Object Mode.
 
-Thay hai chỗ giữ chỗ bằng đường dẫn tuyệt đối đến thư mục chứa SKILL.md này và thư mục dự án chứa Unity/. Với LadyZhen gốc, chạy đoạn sau bằng execute_blender_code. Script tạo scene tạm, đọc 43 Transform từ Sample/root trong prefab, bỏ qua nút Sample chứa Animator, căn tay về T-pose, chỉnh tỷ lệ thân, gán trọng số và xuất LadyZhen/Model/LadyZhenBody_Rigged.fbx cạnh texture. Giữ nguyên Head và file nguồn.
+Với LadyZhen gốc tại C:/Prjs/ToonTinyUnits, chạy đoạn sau bằng execute_blender_code. Script tạo scene tạm, đọc 43 Transform từ Sample/root trong prefab, bỏ qua nút Sample chứa Animator, căn tay về T-pose, chỉnh tỷ lệ thân, gán trọng số và xuất LadyZhen/Model/LadyZhenBody_Rigged.fbx cạnh texture. Giữ nguyên Head và file nguồn.
 
 ~~~python
 from pathlib import Path
-p = Path(r"<absolute-path-to-rig-skill>") / "scripts" / "rig.py"
-params = {"PROJECT_ROOT": r"<absolute-project-root>"}
-exec(compile(p.read_text(encoding='utf-8-sig'),str(p),'exec'),params)
+p = Path.home()/'.codex/skills/rig/scripts/rig.py'
+exec(compile(p.read_text(encoding='utf-8-sig'),str(p),'exec'),{})
 ~~~
 
-Nếu đích đã có, đặt OUTPUT là đường dẫn tuyệt đối mới cạnh texture trong params, giữ PROJECT_ROOT. Chỉ dùng bản xuất sau khi có dòng Verified. Nếu lỗi sau khi xuất, coi file đó là bản chưa kiểm chứng.
+Nếu đích đã có, truyền dict chứa OUTPUT là đường dẫn tuyệt đối mới cạnh texture thay cho dict rỗng. Chỉ dùng bản xuất sau khi có dòng Verified. Nếu lỗi sau khi xuất, coi file đó là bản chưa kiểm chứng.
 
 Với Body khác hoặc nguồn đổi, dùng bản sao script. Kiểm tra các cụm mesh liên thông, kích thước, phía trái phải và tư thế trước khi viết lại fit và cập nhật kiểm tra hash, số đỉnh. Các chỉ số cụm và hệ số tay áo chỉ dành cho LadyZhen. Giữ nguyên thứ tự đỉnh, UV và vật liệu. Kiểm tra lại phép đổi trục nếu prefab đổi hệ tọa độ.
 

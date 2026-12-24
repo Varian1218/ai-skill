@@ -3,8 +3,6 @@ name: debug
 description: Diagnose and fix reported software bugs and regressions using a failing regression test before the fix. Use for bug fixes, including "sua bug" requests. Skip new features, routine refactors, and review-only tasks.
 ---
 
-Main delegates bug diagnosis and fixes to the configured debugger agent. The debugger follows the workflow below. Main handles any Advisor request under $advise.
-
 1. Investigate before editing any code, including tests. Inspect existing code, logs, and inputs. Run existing checks or reproduce the issue without edits. Trace the symptom to the specific faulty decision or state and verify it against evidence. If evidence is insufficient, keep investigating or request the missing reproduction details. Never present a guess as the cause.
 2. Before the first edit, send the user exactly three lines in their language, without a heading or blank lines.
    - What triggers the bug and what happens instead of the expected behavior.
