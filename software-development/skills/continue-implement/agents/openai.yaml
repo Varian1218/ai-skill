@@ -1,0 +1,6 @@
+interface:
+  default_prompt: Use $continue-implement to resume a prepared feature one approved milestone at a time
+  display_name: Continue-Implement
+  short_description: Resume feature milestones through planning and approved implementation
+policy:
+  allow_implicit_invocation: false

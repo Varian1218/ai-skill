@@ -1,8 +1,6 @@
 # Phát triển phần mềm
 
-## Advisor
-
-Gọi [$advisor-implement](skills/advisor-implement/SKILL.md) để Main điều phối từ lập kế hoạch đến kiểm thử. Main chờ bạn duyệt kế hoạch trước khi sửa file.
+## Skill
 
 | Skill riêng | Agent | Model |
 | --- | --- | --- |
@@ -11,8 +9,8 @@ Gọi [$advisor-implement](skills/advisor-implement/SKILL.md) để Main điều
 | [$review](skills/review/SKILL.md) | Reviewer | Luna 6 Medium |
 | [$debug](skills/debug/SKILL.md) | Debugger | Luna 6 Medium |
 | [$advise](skills/advise/SKILL.md) | Advisor | Astra 6.3 High |
-
-Sau khi cài plugin, sao chép năm file TOML từ [agents](skills/advisor-implement/agents/) vào `~/.codex/agents/`. So sánh trước khi thay thế file trùng tên rồi mở phiên mới. Lệnh setup-agents bên dưới dành riêng cho các nhóm Unity.
+| [$develop](skills/develop/SKILL.md) | Triển khai Unity theo phạm vi đã thống nhất | |
+| [$continue-implement](skills/continue-implement/SKILL.md) | Tiếp tục feature theo milestone đã duyệt | |
 
 ### Cấu hình cá nhân
 

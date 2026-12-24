@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop"
+  short_description: "Implement scoped Unity production changes"
+  default_prompt: "Use $develop to implement the agreed Unity change."
