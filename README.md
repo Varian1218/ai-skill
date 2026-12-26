@@ -9,7 +9,7 @@ codex plugin marketplace add Varian1218/ai-skill
 codex plugin add toon-tiny-units@toon-tiny
 ```
 
-## [Phát triển phần mềm](./software-development/)
+## [Software development](./software-development/)
 
 Các skill lập kế hoạch, triển khai và tiếp tục milestone cho dự án Unity, cùng debug, review và cập nhật AGENTS.md.
 
