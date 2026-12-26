@@ -1,4 +1,4 @@
-# Phát triển phần mềm
+# Software development
 
 ## Skill
 
